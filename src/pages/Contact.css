@@ -1,0 +1,330 @@
+/* ============ CONTACT PAGE ============ */
+
+.cp-page {
+  background: #08080a;
+  color: #ffffff;
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+}
+
+/* ================= 1. HERO (DARK) ================= */
+.cp-hero {
+  text-align: center;
+  padding: 90px 24px 70px;
+  background: radial-gradient(ellipse at top center, rgba(201,168,76,0.12) 0%, transparent 65%), #0a0a0a;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.cp-hero-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #c9a84c !important;
+  border: 1px solid rgba(201,168,76,0.3);
+  border-radius: 40px;
+  padding: 6px 18px;
+  margin-bottom: 22px;
+  background: rgba(201,168,76,0.08);
+}
+
+.cp-hero h1 {
+  font-size: clamp(32px, 5vw, 54px);
+  font-weight: 800;
+  line-height: 1.1;
+  color: #ffffff !important;
+  margin: 0 0 16px;
+  font-family: 'Playfair Display', serif;
+}
+
+.cp-hero h1 span {
+  color: #c9a84c !important;
+}
+
+.cp-hero p {
+  font-size: 17px;
+  color: rgba(255,255,255,0.65) !important;
+  max-width: 480px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* ================= 2. BODY (WHITE THEME) ================= */
+.cp-body {
+  background-color: #ffffff !important; /* WHITE BACKGROUND */
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 80px 8%; /* Thoda side margin taaki content screen par fit aaye */
+  align-items: start;
+}
+
+/* ---- LEFT: DETAILS ---- */
+.cp-details {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Light Cards (White/Grey) */
+.cp-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  background: #f8f9fa !important; 
+  border: 1px solid rgba(0, 0, 0, 0.06) !important;
+  border-radius: 16px;
+  padding: 24px;
+  transition: all 0.3s ease;
+}
+
+.cp-card:hover {
+  background: #ffffff !important;
+  border-color: rgba(201,168,76,0.4) !important;
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08), 0 0 20px rgba(201,168,76,0.15);
+}
+
+.cp-card-icon {
+  width: 50px;
+  height: 50px;
+  background: rgba(201,168,76,0.1) !important;
+  color: #c9a84c !important;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.3s ease;
+}
+
+.cp-card:hover .cp-card-icon {
+  background: #c9a84c !important;
+  color: #ffffff !important;
+  transform: scale(1.1) rotate(5deg);
+}
+
+.cp-card-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #777777 !important; /* Dark grey label */
+  margin: 0 0 6px;
+}
+
+.cp-card-value {
+  display: block;
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a1a1a !important; /* Black text */
+  text-decoration: none !important;
+  transition: color 0.2s;
+}
+
+.cp-card-value:hover {
+  color: #c9a84c !important;
+}
+
+.cp-card-value--addr {
+  font-size: 16px;
+  font-weight: 500;
+  color: #1a1a1a !important; /* Black text */
+  line-height: 1.6;
+  margin: 0;
+}
+
+.cp-card-value--sm {
+  font-size: 15px;
+  font-weight: 500;
+  color: #1a1a1a !important; /* Black text */
+  word-break: break-all;
+}
+
+.cp-card-hint {
+  font-size: 13px;
+  color: #888888 !important;
+  margin: 6px 0 0;
+}
+
+/* ---- BUTTONS ---- */
+.cp-whatsapp-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: #25D366 !important;
+  color: #ffffff !important;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 16px 24px;
+  border-radius: 12px;
+  text-decoration: none !important;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(37, 211, 102, 0.2);
+}
+
+.cp-whatsapp-cta:hover {
+  background: #20c05d !important;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 28px rgba(37, 211, 102, 0.4);
+}
+
+.cp-call-now-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #c9a84c !important;
+  color: #0a0a0a !important;
+  font-size: 16px;
+  font-weight: 800;
+  padding: 18px 24px;
+  border-radius: 12px;
+  text-decoration: none !important;
+  transition: all 0.3s ease;
+  margin-top: 8px;
+  box-shadow: 0 4px 24px rgba(201,168,76,0.25);
+}
+
+.cp-call-now-btn:hover {
+  background: #e0bc60 !important;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 32px rgba(201,168,76,0.4);
+}
+
+/* ---- RIGHT: MAP (NATURAL COLORS) ---- */
+.cp-map-wrap {
+  position: relative;
+  height: 100%;
+  min-height: 500px;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.08) !important;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+.cp-map-wrap iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: none;
+  filter: none !important; /* Map ab normal (natural colors) mein dikhega */
+}
+
+.cp-map-label {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  background: #ffffff !important;
+  padding: 16px 20px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1a1a1a !important;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.cp-map-label svg {
+  fill: #c9a84c !important;
+}
+
+/* ================= 3. BOTTOM STRIP (DARK) ================= */
+.cp-bottom-strip {
+  background: #0a0a0a !important; /* Dark background */
+  border-top: 1px solid rgba(201,168,76,0.15);
+  padding: 80px 24px;
+  text-align: center;
+}
+
+.cp-bottom-strip h2 {
+  font-size: clamp(26px, 4vw, 42px);
+  font-weight: 800;
+  color: #ffffff !important;
+  margin: 0 0 16px;
+  font-family: 'Playfair Display', serif;
+}
+
+.cp-bottom-strip p {
+  color: rgba(255,255,255,0.6) !important;
+  font-size: 17px;
+  margin: 0 0 36px;
+}
+
+.cp-strip-actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.cp-strip-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 36px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: all 0.3s ease;
+}
+
+.cp-strip-btn--primary {
+  background: #c9a84c !important;
+  color: #0a0a0a !important;
+  border: 1px solid #c9a84c !important;
+}
+
+.cp-strip-btn--primary:hover {
+  background: #e0bc60 !important;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(201,168,76,0.4);
+}
+
+.cp-strip-btn--secondary {
+  background: transparent !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255,255,255,0.3) !important;
+}
+
+.cp-strip-btn--secondary:hover {
+  border-color: #c9a84c !important;
+  color: #c9a84c !important;
+  transform: translateY(-3px);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 992px) {
+  .cp-body {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 60px 24px;
+  }
+
+  .cp-map-wrap {
+    min-height: 350px;
+  }
+}
+
+@media (max-width: 600px) {
+  .cp-hero {
+    padding: 70px 20px 50px;
+  }
+  
+  .cp-bottom-strip {
+    padding: 60px 20px;
+  }
+  
+  .cp-strip-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

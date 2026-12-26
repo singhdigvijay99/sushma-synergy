@@ -1,0 +1,244 @@
+/* ================= GLOBAL ================= */
+.about-page {
+  font-family: "Inter", sans-serif;
+  overflow-x: hidden;
+}
+
+.about-page section {
+  padding: 100px 20px;
+  text-align: center;
+  position: relative;
+}
+
+.about-page h2 {
+  font-size: clamp(32px, 4vw, 42px);
+  font-family: "Playfair Display", serif;
+  margin-bottom: 20px;
+}
+
+/* ================= SECTION THEMES ================= */
+.section-light { background-color: #ffffff !important; color: #1a1a1a; }
+.section-light h2, .section-light h3 { color: #1a1a1a !important; }
+.section-light p { color: #555555 !important; }
+
+.section-dark { background-color: #0a0a0a !important; color: #ffffff; }
+.section-dark h2, .section-dark h3 { color: #ffffff !important; }
+.section-dark p { color: rgba(255, 255, 255, 0.7) !important; }
+
+/* ================= 1. HERO (DARK WITH BACKGROUND IMAGE) ================= */
+.about-hero {
+  position: relative;
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 120px 20px 80px;
+  text-align: center;
+  
+  /* 🌟 Background Image + Dark Overlay (Ek hi line mein) */
+  background: 
+    linear-gradient(to bottom, rgba(10, 10, 10, 0.75) 0%, rgba(10, 10, 10, 0.95) 100%),
+    url(../../public/images/Denim.png) center/cover no-repeat;
+}
+
+/* Text ko aur clear dikhane ke liye */
+.about-hero h1 {
+  font-size: clamp(36px, 5vw, 56px);
+  font-weight: 800;
+  margin-bottom: 20px;
+  font-family: "Playfair Display", serif;
+  color: #ffffff !important;
+  text-shadow: 0 4px 15px rgba(0, 0, 0, 0.8); /* Text Shadow */
+}
+
+.about-hero span {
+  color: #c9a84c !important;
+}
+
+.about-hero p {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 18px;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.85) !important;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8); /* Text Shadow */
+}
+/* ================= 2. OVERVIEW (LIGHT) ================= */
+.about-container {
+  display: flex;
+  gap: 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: center;
+}
+
+.about-text {
+  flex: 1;
+  text-align: left;
+}
+
+.about-text p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.about-highlight {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.about-box {
+  padding: 30px;
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+.about-box h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  font-family: "Playfair Display", serif;
+}
+
+/* ================= 3. VISION (DARK) ================= */
+.about-vision {
+  display: flex;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.vision-box {
+  flex: 1;
+  padding: 50px 40px;
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+.vision-box h2 {
+  font-size: 28px;
+  margin-bottom: 16px;
+}
+
+.vision-box p {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* ================= 4. SERVICES (LIGHT) ================= */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  max-width: 1200px;
+  margin: 40px auto 0;
+}
+
+.service-card {
+  padding: 35px 25px;
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+.service-card h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: #c9a84c !important;
+}
+
+.service-card p {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* ================= 5. CTA (DARK) ================= */
+.about-cta {
+  background: radial-gradient(ellipse at center, rgba(201, 168, 76, 0.1) 0%, transparent 60%), #0a0a0a;
+}
+
+.about-cta h2 {
+  font-size: clamp(32px, 4vw, 46px);
+  margin-bottom: 20px;
+}
+
+.about-cta p {
+  font-size: 18px;
+  margin-bottom: 40px;
+  max-width: 600px;
+  margin-inline: auto;
+}
+
+.about-btn {
+  display: inline-block;
+  background: #c9a84c !important;
+  color: #0a0a0a !important;
+  padding: 14px 36px;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none !important;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.about-btn:hover {
+  background: #e0bc60 !important;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(201, 168, 76, 0.4);
+}
+
+/* ================= CARDS (LIGHT & DARK) ================= */
+.light-card {
+  background: #f8f9fa;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+}
+
+.light-card:hover {
+  background: #ffffff;
+  border-color: rgba(201, 168, 76, 0.4);
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08), 0 0 20px rgba(201, 168, 76, 0.15);
+}
+
+.dark-card {
+  background: #111111;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+}
+
+.dark-card:hover {
+  background: #151515;
+  border-color: rgba(201, 168, 76, 0.4);
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6), 0 0 20px rgba(201, 168, 76, 0.15);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 992px) {
+  .about-container {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .about-text {
+    text-align: center;
+  }
+  .about-vision {
+    flex-direction: column;
+  }
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+  .about-page section {
+    padding: 70px 20px;
+  }
+}

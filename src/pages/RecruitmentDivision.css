@@ -1,0 +1,485 @@
+/* ================= GLOBAL ================= */
+.recruitment-page {
+  font-family: "Inter", sans-serif;
+  overflow-x: hidden;
+}
+
+.recruitment-page section {
+  padding: 100px 20px;
+  text-align: center;
+  position: relative;
+}
+
+.recruitment-page h2 {
+  font-size: clamp(32px, 4vw, 42px);
+  font-family: "Playfair Display", serif;
+  margin-bottom: 20px;
+}
+
+.section-title {
+  font-size: clamp(32px, 4vw, 42px);
+  margin-bottom: 15px;
+}
+.section-subtext {
+  font-size: 16px;
+  margin-bottom: 50px;
+  max-width: 700px;
+  margin-inline: auto;
+}
+.subtext {
+  margin-bottom: 2rem;
+}
+/* ================= SECTION THEMES ================= */
+.section-light {
+  background-color: #ffffff !important;
+  color: #1a1a1a;
+}
+.section-light h2,
+.section-light h3 {
+  color: #1a1a1a !important;
+}
+.section-light p {
+  color: #555555 !important;
+}
+
+.section-dark {
+  background-color: #0a0a0a !important;
+  color: #ffffff;
+}
+.section-dark h2,
+.section-dark h3 {
+  color: #ffffff !important;
+}
+.section-dark p {
+  color: rgba(255, 255, 255, 0.7) !important;
+}
+
+/* ================= BUTTONS (Shine Animation) ================= */
+.primary-btn {
+  background: #c9a84c !important;
+  color: #0a0a0a !important;
+  border: none;
+  padding: 14px 32px;
+  font-weight: 700;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.primary-btn:hover {
+  background: #e0bc60 !important;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(201, 168, 76, 0.4);
+}
+
+/* Button Shine Effect */
+.primary-btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.4),
+    transparent
+  );
+  transform: skewX(-25deg);
+  transition: 0.5s;
+  z-index: -1;
+}
+.primary-btn:hover::after {
+  left: 150%;
+}
+
+/* ================= HERO ================= */
+.recruitment-hero {
+  position: relative;
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 120px !important;
+  background: url(../../public/images/higing.png) center/cover no-repeat;
+}
+
+.recruitment-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(10, 10, 10, 0.85) 0%,
+    rgba(10, 10, 10, 0.65) 50%,
+    rgba(10, 10, 10, 0.85) 100%
+  );
+  z-index: 1;
+}
+
+.recruitment-hero .hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 850px;
+}
+
+.recruitment-hero h1 {
+  font-size: clamp(36px, 5vw, 60px);
+  line-height: 1.15;
+}
+.recruitment-hero span {
+  color: #c9a84c !important;
+  text-shadow: 0 0 20px rgba(201, 168, 76, 0.4);
+}
+.recruitment-hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  max-width: 700px;
+  margin-inline: auto;
+  line-height: 1.7;
+}
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* ================= CARD GRIDS (3 Cards Per Row) ================= */
+
+/* Jobs & Services Grid */
+.job-grid,
+.services-grid,
+.why-grid {
+  display: grid;
+  /* Exact 3 cards per row */
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ================= CARDS BASE ================= */
+.light-card,
+.dark-card {
+  border-radius: 16px;
+  transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+  position: relative;
+  overflow: hidden;
+  text-align: left;
+  z-index: 1;
+}
+
+/* Card Shine Effect */
+.light-card::before,
+.dark-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  transform: skewX(-25deg);
+  transition: 0.6s;
+  z-index: -1;
+}
+.light-card::before {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(201, 168, 76, 0.08),
+    transparent
+  );
+}
+.dark-card::before {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(201, 168, 76, 0.1),
+    transparent
+  );
+}
+.light-card:hover::before,
+.dark-card:hover::before {
+  left: 200%;
+}
+
+/* Light Card (White Theme) */
+.light-card {
+  background: #f8f9fa;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+}
+.light-card h3 {
+  color: #1a1a1a !important;
+}
+.light-card p {
+  color: #555555 !important;
+}
+.light-card:hover {
+  background: #ffffff;
+  transform: translateY(-8px);
+  border-color: rgba(201, 168, 76, 0.4);
+  box-shadow:
+    0 15px 35px rgba(0, 0, 0, 0.08),
+    0 0 20px rgba(201, 168, 76, 0.15);
+}
+
+/* Dark Card (Black Theme) */
+.dark-card {
+  background: #111111;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+.dark-card h3 {
+  color: #ffffff !important;
+}
+.dark-card p {
+  color: rgba(255, 255, 255, 0.6) !important;
+}
+.dark-card:hover {
+  background: #151515;
+  transform: translateY(-8px);
+  border-color: rgba(201, 168, 76, 0.4);
+  box-shadow:
+    0 15px 35px rgba(0, 0, 0, 0.6),
+    0 0 20px rgba(201, 168, 76, 0.15);
+}
+
+/* ================= ICONS ANIMATION ================= */
+.service-icon,
+.why-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  background: rgba(201, 168, 76, 0.1);
+  color: #c9a84c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* Icon Pop & Rotate on Hover */
+.light-card:hover .service-icon,
+.light-card:hover .why-icon,
+.dark-card:hover .service-icon,
+.dark-card:hover .why-icon {
+  background: #c9a84c;
+  color: #0a0a0a;
+  transform: scale(1.15) rotate(8deg);
+  box-shadow: 0 8px 20px rgba(201, 168, 76, 0.4);
+}
+
+/* ================= JOB CARDS ================= */
+.job-card {
+  padding: 30px;
+}
+.job-card h3 {
+  color: #c9a84c !important;
+  margin-bottom: 10px;
+  font-size: 22px;
+  font-family: "Playfair Display", serif;
+}
+.job-card p {
+  margin-bottom: 24px;
+  font-size: 15px;
+}
+.job-card button {
+  background: transparent;
+  border: 1px solid #c9a84c;
+  color: #c9a84c;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.job-card button:hover {
+  background: #c9a84c;
+  color: #0a0a0a;
+  transform: translateY(-2px);
+}
+
+/* ================= SERVICES CARDS ================= */
+.service-card {
+  padding: 35px;
+}
+.service-card h3 {
+  color: #c9a84c !important;
+  margin-bottom: 12px;
+  font-size: 22px;
+  font-family: "Playfair Display", serif;
+}
+.service-card p {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* ================= WHY CARDS ================= */
+.why-card {
+  padding: 35px;
+}
+.why-card h3 {
+  margin-bottom: 12px;
+  font-size: 22px;
+  font-family: "Playfair Display", serif;
+}
+.why-card p {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* ================= PROCESS TIMELINE ================= */
+.process-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  max-width: 850px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.process-timeline::before {
+  content: "";
+  position: absolute;
+  left: 35px;
+  top: 0;
+  width: 2px;
+  height: 100%;
+  background: rgba(201, 168, 76, 0.2);
+  z-index: 0;
+}
+
+.process-timeline::after {
+  content: "";
+  position: absolute;
+  left: 35px;
+  top: 0;
+  width: 2px;
+  height: 30%;
+  background: linear-gradient(to bottom, transparent, #c9a84c, transparent);
+  animation: timelineShine 3s infinite linear;
+  z-index: 1;
+}
+
+@keyframes timelineShine {
+  0% {
+    top: 0;
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    top: 100%;
+    opacity: 0;
+  }
+}
+
+.process-step {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 25px 30px;
+  position: relative;
+  z-index: 2;
+}
+.step-number {
+  min-width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #c9a84c;
+  color: #0a0a0a;
+  font-weight: 800;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* Number Pop */
+.process-step:hover .step-number {
+  transform: scale(1.15);
+  box-shadow: 0 0 20px rgba(201, 168, 76, 0.5);
+}
+
+.step-content h3 {
+  margin-bottom: 8px;
+  font-size: 22px;
+  font-family: "Playfair Display", serif;
+}
+.step-content p {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* ================= CTA BOX ================= */
+.cta-box {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 60px 40px;
+  text-align: center;
+}
+.cta-box h2 {
+  margin-bottom: 15px;
+  font-size: clamp(28px, 4vw, 38px);
+}
+.cta-box p {
+  margin-bottom: 30px;
+  font-size: 17px;
+}
+.cta-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* ================= RESPONSIVE ================= */
+/* Tablet (2 per row) */
+@media (max-width: 1024px) {
+  .job-grid,
+  .services-grid,
+  .why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile (1 per row) */
+@media (max-width: 768px) {
+  .recruitment-page section {
+    padding: 70px 20px;
+  }
+
+  .job-grid,
+  .services-grid,
+  .why-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .process-timeline::before,
+  .process-timeline::after {
+    left: 25px;
+  }
+  .process-step {
+    padding: 20px;
+    gap: 15px;
+  }
+  .step-number {
+    min-width: 50px;
+    height: 50px;
+    font-size: 18px;
+  }
+}

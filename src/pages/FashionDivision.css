@@ -1,0 +1,545 @@
+/* ============ FASHION DIVISION ============ */
+
+.fashion-page {
+  background: #08080a;
+  color: #ffffff;
+  min-height: 100vh;
+  font-family: "Inter", sans-serif;
+}
+
+/* ================= SECTION THEMES ================= */
+.section-dark {
+  background-color: #0a0a0a !important;
+  color: #ffffff;
+}
+.section-dark h2,
+.section-dark h3,
+.section-dark h4 {
+  color: #ffffff !important;
+}
+.section-dark p {
+  color: rgba(255, 255, 255, 0.65) !important;
+}
+
+.section-light {
+  background-color: #ffffff !important;
+  color: #1a1a1a;
+}
+.section-light h2,
+.section-light h3,
+.section-light h4 {
+  color: #1a1a1a !important;
+}
+.section-light p {
+  color: #555555 !important;
+}
+
+/* ================= 1. HERO (DARK) ================= */
+.fashion-hero {
+  position: relative;
+  min-height: 92vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 120px 24px 80px;
+
+  background:
+    linear-gradient(to bottom, rgba(8, 8, 10, 0.65) 0%, rgba(8, 8, 10, 0.95) 100%),
+    url(../../public/images/combo.png) center/cover no-repeat;
+}
+
+.fashion-hero-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #c9a84c !important;
+  border: 1px solid rgba(201, 168, 76, 0.3);
+  border-radius: 40px;
+  padding: 6px 18px;
+  margin-bottom: 24px;
+  background: rgba(201, 168, 76, 0.07);
+  backdrop-filter: blur(5px);
+}
+
+.fashion-hero-content {
+  max-width: 760px;
+  margin: 0 auto;
+  z-index: 2;
+}
+
+.fashion-hero h1 {
+  font-size: clamp(40px, 7vw, 76px);
+  font-weight: 900;
+  color: #ffffff !important;
+  line-height: 1;
+  margin: 0 0 20px;
+  letter-spacing: -1px;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.8);
+}
+
+.fashion-hero h1 span {
+  color: #c9a84c !important;
+}
+
+.fashion-hero p {
+  font-size: clamp(15px, 2vw, 18px);
+  color: rgba(255, 255, 255, 0.8) !important;
+  max-width: 580px;
+  margin: 0 auto 36px;
+  line-height: 1.7;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
+}
+
+.fashion-hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* ---- BUTTONS ---- */
+.fashion-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: 0.25s;
+  white-space: nowrap;
+}
+
+.fashion-btn--primary {
+  background: #c9a84c !important;
+  color: #0a0a0a !important;
+  border: 1px solid #c9a84c !important;
+}
+.fashion-btn--primary:hover {
+  background: #e0bc60 !important;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(201, 168, 76, 0.4);
+}
+
+.fashion-btn--secondary {
+  background: rgba(0, 0, 0, 0.5) !important;
+  color: #ffffff !important;
+  
+  backdrop-filter: blur(5px);
+}
+.fashion-btn--secondary:hover {
+  border-color: #c9a84c !important;
+  transform: translateY(-3px);
+}
+
+.fashion-hero-badge-strip {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 16px 24px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  color: #c9a84c !important;
+  border-top: 1px solid rgba(201, 168, 76, 0.2);
+  flex-wrap: wrap;
+  z-index: 2;
+}
+
+/* ================= SECTION HEAD ================= */
+.fashion-section-head {
+  text-align: center;
+  margin-bottom: 50px;
+}
+.fashion-section-head h2 {
+  font-size: clamp(28px, 4vw, 44px);
+  font-weight: 800;
+  margin: 12px 0 14px;
+  font-family: "Playfair Display", serif;
+}
+.fashion-section-head h2 span {
+  color: #c9a84c !important;
+}
+.fashion-section-head p {
+  font-size: 16px;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.section-tag {
+  display: inline-block;
+  color: #c9a84c !important;
+  background: rgba(201, 168, 76, 0.08);
+  border: 1px solid rgba(201, 168, 76, 0.3);
+  padding: 6px 16px;
+  border-radius: 40px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* ================= 2. COLLECTIONS (LIGHT) ================= */
+.fashion-collections {
+  padding: 90px 40px;
+  margin: 0 auto;
+}
+
+.fashion-collection-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.fashion-col-card {
+  background: #f8f9fa;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+  text-align: left;
+  
+  /* Flexbox for Equal Height & Bottom Buttons */
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.fashion-col-card:hover {
+  background: #ffffff;
+  border-color: rgba(201, 168, 76, 0.4);
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1), 0 0 20px rgba(201, 168, 76, 0.15);
+}
+
+.fashion-col-img-wrap {
+  position: relative;
+  height: 280px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.fashion-col-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.fashion-col-card:hover .fashion-col-img-wrap img {
+  transform: scale(1.1);
+}
+
+.fashion-col-tag {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: rgba(0, 0, 0, 0.75);
+  color: #c9a84c !important;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid rgba(201, 168, 76, 0.3);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+
+/* Body content */
+.fashion-col-body {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.fashion-col-body h3 {
+  font-size: 22px;
+  font-weight: 800;
+  color: #1a1a1a !important;
+  margin: 0 0 12px;
+  font-family: "Playfair Display", serif;
+}
+
+.fashion-col-body p {
+  font-size: 14px;
+  color: #555555 !important;
+  line-height: 1.7;
+  margin: 0 0 24px;
+  flex-grow: 1; /* Pushes buttons to the bottom */
+}
+
+/* Buttons Layout */
+.fashion-col-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: auto; /* Fixes buttons to bottom */
+  width: 100%;
+}
+
+/* WhatsApp Button */
+.fashion-wa-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: #25d366 !important;
+  color: #ffffff !important;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 12px 0;
+  border-radius: 8px;
+  text-decoration: none !important;
+  transition: 0.3s;
+  flex: 1; /* Takes 50% width */
+}
+.fashion-wa-btn:hover {
+  background: #20c05d !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(37, 211, 102, 0.3);
+}
+
+/* Call Button */
+.fashion-call-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: #f0f0f0 !important;
+  color: #c9a84c !important;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 12px 0;
+  border-radius: 8px;
+  text-decoration: none !important;
+  border: 1px solid rgba(201, 168, 76, 0.4) !important;
+  transition: 0.3s;
+  flex: 1; /* Takes 50% width */
+}
+.fashion-call-btn:hover {
+  background: rgba(201, 168, 76, 0.15) !important;
+  border-color: #c9a84c !important;
+  transform: translateY(-2px);
+}
+
+/* ================= 3. GALLERY (DARK) ================= */
+.fashion-gallery {
+  padding: 100px 40px;
+  background: #0a0a0a;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.fashion-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.fashion-gallery-card {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  cursor: pointer;
+  height: 350px; /* Fixed height for equal sizes */
+  display: block;
+  text-decoration: none !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.fashion-gallery-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.fashion-gallery-card:hover img {
+  transform: scale(1.1);
+}
+
+.fashion-gallery-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.95) 0%, transparent 60%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 24px;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.fashion-gallery-card:hover .fashion-gallery-overlay {
+  opacity: 1;
+}
+.fashion-gallery-overlay h4 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff !important;
+  margin: 0 0 4px;
+  font-family: "Playfair Display", serif;
+  transform: translateY(10px);
+  transition: transform 0.3s ease;
+}
+.fashion-gallery-card:hover .fashion-gallery-overlay h4 {
+  transform: translateY(0);
+}
+
+.fashion-gallery-overlay p {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.7) !important;
+  margin: 0 0 16px;
+}
+
+.fashion-gallery-cta {
+  display: inline-block;
+  background: #c9a84c !important;
+  color: #0a0a0a !important;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none !important;
+  align-self: flex-start;
+  transition: 0.2s;
+}
+.fashion-gallery-cta:hover {
+  background: #e0bc60 !important;
+  transform: translateY(-2px);
+}
+
+/* ================= 4. WHY US (LIGHT) ================= */
+.fashion-why {
+  padding: 100px 40px;
+  margin: 0 auto;
+}
+
+.fashion-why-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.fashion-why-card {
+  background: #f8f9fa;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 16px;
+  padding: 32px 24px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+.fashion-why-card:hover {
+  border-color: rgba(201, 168, 76, 0.4);
+  background: #ffffff;
+  transform: translateY(-6px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08), 0 0 20px rgba(201, 168, 76, 0.15);
+}
+
+.fashion-why-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 20px;
+  background: rgba(201, 168, 76, 0.1);
+  color: #c9a84c !important;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+.fashion-why-card:hover .fashion-why-icon {
+  background: #c9a84c;
+  color: #0a0a0a !important;
+  transform: rotate(8deg) scale(1.1);
+}
+
+.fashion-why-card h4 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a1a1a !important;
+  margin: 0 0 10px;
+}
+.fashion-why-card p {
+  font-size: 14px;
+  color: #555555 !important;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ================= 5. CTA (DARK) ================= */
+.fashion-cta {
+  background: radial-gradient(ellipse at center, rgba(201, 168, 76, 0.15) 0%, transparent 60%), #0a0a0a;
+  border-top: 1px solid rgba(201, 168, 76, 0.15);
+  padding: 100px 24px;
+  text-align: center;
+}
+.fashion-cta h2 {
+  font-size: clamp(28px, 4vw, 46px);
+  font-weight: 900;
+  color: #ffffff !important;
+  margin: 0 0 16px;
+  font-family: "Playfair Display", serif;
+}
+.fashion-cta h2 span {
+  color: #c9a84c !important;
+}
+.fashion-cta p {
+  font-size: 17px;
+  color: rgba(255, 255, 255, 0.7) !important;
+  margin: 0 0 36px;
+}
+.fashion-cta-actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* ================= RESPONSIVE ================= */
+/* Tablet & Smaller Desktop */
+@media (max-width: 1200px) {
+  .fashion-collection-grid { grid-template-columns: repeat(3, 1fr); }
+  .fashion-gallery-grid { grid-template-columns: repeat(3, 1fr); }
+  .fashion-gallery-card { height: 300px; }
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .fashion-collection-grid { grid-template-columns: repeat(2, 1fr); }
+  .fashion-why-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .fashion-collections { padding: 60px 20px; }
+  .fashion-collection-grid { grid-template-columns: 1fr; }
+  
+  .fashion-gallery { padding: 60px 20px; }
+  .fashion-gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  .fashion-gallery-card { height: 250px; }
+
+  .fashion-why { padding: 60px 20px; }
+  .fashion-why-grid { grid-template-columns: 1fr 1fr; }
+  .fashion-hero-badge-strip { gap: 20px; font-size: 11px; }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .fashion-gallery-grid { grid-template-columns: 1fr; }
+  .fashion-gallery-card { height: 380px; }
+  .fashion-why-grid { grid-template-columns: 1fr; }
+}

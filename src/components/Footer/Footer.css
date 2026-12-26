@@ -1,0 +1,229 @@
+/* =========================================================
+   FOOTER - CLEAN WHITE THEME
+========================================================= */
+
+.ft-footer-section {
+  background: #ffffff;
+  color: #1a1a1a;
+  padding: 80px 0 40px;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  position: relative;
+  overflow: hidden;
+  font-family: 'Inter', sans-serif;
+}
+
+.ft-footer-container {
+  width: 90%;
+  max-width: 1350px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+  gap: 40px;
+  position: relative;
+  z-index: 1;
+}
+
+/* =========================================================
+   BRAND AREA & LOGO
+========================================================= */
+.ft-footer-logo-wrap {
+  margin-bottom: 20px;
+}
+
+.ft-footer-logo-wrap a {
+  display: inline-block;
+  text-decoration: none;
+}
+
+.ft-footer-logo-img {
+  width: auto;
+  height: 60px;
+  max-width: 200px;
+  object-fit: contain;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.ft-footer-logo-wrap a:hover .ft-footer-logo-img {
+  transform: scale(1.03);
+  opacity: 0.9;
+}
+
+.ft-footer-text {
+  margin-top: 12px;
+  font-size: 15px;
+  color: #555555;
+  line-height: 1.7;
+}
+
+/* Contact Links (Email & Phone) */
+.ft-footer-link-highlight {
+  color: #c9a84c;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-weight: 500;
+}
+
+.ft-footer-link-highlight:hover {
+  color: #a8873a;
+  text-decoration: underline;
+}
+
+/* =========================================================
+   SOCIAL ICONS
+========================================================= */
+.ft-footer-social {
+  margin-top: 24px;
+  display: flex;
+  gap: 12px;
+}
+
+.ft-social-icon {
+  width: 42px;
+  height: 42px;
+  background: #f7f7f7;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.ft-social-icon svg {
+  fill: #555555;
+  transition: fill 0.3s ease;
+}
+
+.ft-social-icon:hover {
+  background: #c9a84c;
+  border-color: #c9a84c;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(201, 168, 76, 0.3);
+}
+
+.ft-social-icon:hover svg {
+  fill: #ffffff !important;
+}
+
+/* =========================================================
+   HEADINGS & LINKS
+========================================================= */
+.ft-footer-heading {
+  font-size: 18px;
+  margin-bottom: 24px;
+  font-weight: 600;
+  color: #1a1a1a;
+  font-family: 'Playfair Display', serif;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.ft-footer-heading::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 30px;
+  height: 2px;
+  background: #c9a84c;
+  border-radius: 2px;
+}
+
+/* =========================================================
+   🌟 PERFECT HOVER EFFECT (No Overlap & No Clipping)
+========================================================= */
+.ft-footer-links {
+  padding: 0;
+  margin: 0;
+}
+
+.ft-footer-links li {
+  list-style: none;
+  margin: 14px 0;
+  font-size: 15px;
+  cursor: pointer;
+  /* Text ko left se thoda space diya taaki clip na ho */
+  padding-left: 20px; 
+}
+
+.ft-footer-links a {
+  text-decoration: none !important; 
+  color: #666666;
+  display: inline-block;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  position: relative;
+}
+
+/* Arrow (Text ke bilkul left mein set hoga) */
+.ft-footer-links a::before {
+  content: "→";
+  position: absolute;
+  left: -20px; 
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0;
+  color: #c9a84c;
+  transition: all 0.3s ease;
+  font-weight: bold;
+}
+
+/* Hover State (Text sirf 10px shift hoga) */
+.ft-footer-links a:hover {
+  color: #c9a84c !important;
+  transform: translateX(10px); 
+}
+
+/* Hover karne par arrow smoothly aayega */
+.ft-footer-links a:hover::before {
+  opacity: 1;
+  left: -15px; 
+}
+
+/* =========================================================
+   BOTTOM COPYRIGHT
+========================================================= */
+.ft-footer-bottom {
+  margin-top: 60px;
+  text-align: center;
+  font-size: 14px;
+  color: #888888;
+  padding-top: 24px;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  width: 90%;
+  max-width: 1350px;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  z-index: 1;
+}
+
+/* =========================================================
+   RESPONSIVE DESIGN
+========================================================= */
+@media (max-width: 992px) {
+  .ft-footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .ft-footer-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .ft-footer-section {
+    padding: 60px 0 30px;
+  }
+  
+  .ft-footer-bottom {
+    margin-top: 40px;
+  }
+}
+
+/* =========================================================
+   GLOBAL FIX (Browser Blue Outline Hatane Ke Liye)
+========================================================= */
+a:focus, button:focus {
+  outline: none !important;
+}

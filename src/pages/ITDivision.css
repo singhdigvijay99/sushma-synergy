@@ -1,0 +1,560 @@
+/* ================= GLOBAL SETTINGS ================= */
+.it-page {
+  background: #08080a;
+  color: #ffffff;
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+.it-page section {
+  padding: 100px 20px;
+  text-align: center;
+  position: relative;
+}
+
+.it-page h2 {
+  font-size: clamp(32px, 4vw, 42px);
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 20px;
+  color: #ffffff;
+  line-height: 1.25;
+}
+
+.section-heading {
+  max-width: 900px;
+  margin: 0 auto 60px;
+}
+
+.section-tag {
+  display: inline-block;
+  color: #c9a84c !important;
+  background: rgba(201, 168, 76, 0.08);
+  border: 1px solid rgba(201, 168, 76, 0.3);
+  padding: 8px 20px;
+  border-radius: 40px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* ================= SCROLL REVEAL ANIMATION ================= */
+.reveal {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s cubic-bezier(0.25, 0.8, 0.25, 1);
+  will-change: transform, opacity;
+}
+
+.reveal.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Agar reveal-left ya right use kiya ho toh */
+.reveal-left {
+  transform: translateX(-50px);
+}
+.reveal-left.revealed {
+  transform: translateX(0);
+}
+
+.reveal-right {
+  transform: translateX(50px);
+}
+.reveal-right.revealed {
+  transform: translateX(0);
+}
+
+/* ================= GLASS SYSTEM (DARK CARDS) ================= */
+.glass-card {
+  background: #111111;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.glass-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(120deg, transparent, rgba(201, 168, 76, 0.15), transparent);
+  opacity: 0;
+  transition: 0.4s;
+  pointer-events: none;
+}
+
+.glass-card:hover::before {
+  opacity: 1;
+}
+
+.glass-card:hover {
+  transform: translateY(-8px);
+  background: #151515;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), 0 0 30px rgba(201, 168, 76, 0.1);
+  border-color: rgba(201, 168, 76, 0.4);
+}
+
+/* ================= HERO SECTION (DARK) ================= */
+.it-hero {
+  position: relative;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 140px 20px 80px;
+  background: url(../../public/images/ITtechnology.png) center/cover no-repeat;
+  overflow: hidden;
+}
+
+.it-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(8, 8, 10, 0.9) 0%, rgba(8, 8, 10, 0.7) 50%, rgba(8, 8, 10, 0.9) 100%);
+  z-index: 1;
+}
+
+.it-hero-content {
+  position: relative;
+  text-align: center;
+  max-width: 1100px;
+  z-index: 2;
+  background: rgba(15, 15, 15, 0.5);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 50px 40px;
+  border-radius: 20px;
+  border: 1px solid rgba(201, 168, 76, 0.2);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+}
+
+.hero-badge {
+  display: inline-block;
+  padding: 10px 22px;
+  margin-bottom: 28px;
+  border-radius: 40px;
+  border: 1px solid rgba(201, 168, 76, 0.35);
+  background: rgba(201, 168, 76, 0.08);
+  color: #c9a84c !important;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.it-hero h1 {
+  font-size: clamp(35px, 6vw, 60px);
+  font-weight: 800;
+  color: #ffffff !important;
+  margin-bottom: 25px;
+  line-height: 1.15;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.8);
+}
+
+.it-hero h1 span {
+  display: block;
+  color: #c9a84c !important;
+}
+
+.it-hero p {
+  max-width: 780px;
+  margin: 0 auto 20px;
+  font-size: 18px;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.hero-description {
+  max-width: 820px;
+  margin: 0 auto 40px !important;
+  color: rgba(255, 255, 255, 0.85) !important;
+}
+
+/* ================= BUTTONS ================= */
+.it-hero-buttons, .it-cta-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.primary-btn, .cta-primary {
+  background-color: #c9a84c !important;
+  color: #0a0a0a !important;
+  border: none;
+  padding: 14px 32px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.primary-btn:hover, .cta-primary:hover {
+  background-color: #e0bc60 !important;
+  box-shadow: 0 10px 25px rgba(201, 168, 76, 0.4);
+  transform: translateY(-3px);
+}
+
+.secondary-btnit, .cta-secondary {
+  background-color: rgba(0, 0, 0, 0.5) !important;
+  border: 1px solid #c9a84c !important;
+  color: #ffffff !important;
+  padding: 14px 32px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: 0.3s;
+  backdrop-filter: blur(5px);
+}
+
+.secondary-btnit:hover, .cta-secondary:hover {
+  background-color: #c9a84c !important;
+  color: #0a0a0a !important;
+  transform: translateY(-3px);
+}
+
+/* ================= 2. ABOUT SECTION (DARK) ================= */
+.it-about {
+  background-color: #0a0a0a;
+}
+
+.it-about-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+}
+
+.it-about-text {
+  text-align: left;
+}
+
+.it-about-text h2 {
+  text-align: left;
+}
+
+.it-about-text p {
+  font-size: 16px;
+  line-height: 1.9;
+  color: rgba(255, 255, 255, 0.7) !important;
+  margin-bottom: 20px;
+}
+
+.it-about-highlight {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.it-stat {
+  padding: 30px;
+  text-align: left;
+}
+
+.it-stat h3 {
+  color: #c9a84c !important;
+  font-size: 20px;
+  margin-bottom: 14px;
+}
+
+.it-stat p {
+  color: rgba(255, 255, 255, 0.65) !important;
+  font-size: 14.5px;
+  line-height: 1.7;
+}
+
+/* ================= 3. SERVICES SECTION (WHITE) ================= */
+.it-services {
+  background-color: #ffffff !important;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+  padding: 100px 20px;
+}
+
+.it-services .section-heading h2 { color: #1a1a1a !important; }
+.it-services .section-tag { background: rgba(201, 168, 76, 0.1) !important; }
+.it-services-subtext { color: #555555 !important; }
+
+.it-services-grid {
+  max-width: 1350px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+}
+
+/* White Cards for Services */
+.it-service-card {
+  background: #f8f9fa !important; 
+  border: 1px solid rgba(0, 0, 0, 0.06) !important;
+  border-radius: 16px;
+  padding: 35px;
+  text-align: left;
+  transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.it-service-card:hover {
+  background: #ffffff !important;
+  transform: translateY(-8px);
+  border-color: rgba(201, 168, 76, 0.4) !important;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08), 0 0 20px rgba(201, 168, 76, 0.15);
+}
+
+.it-service-card h3 {
+  color: #c9a84c !important; 
+  font-size: 22px;
+  margin-bottom: 20px;
+  font-weight: 700;
+  font-family: 'Playfair Display', serif;
+}
+
+.it-service-card ul { list-style: none; padding: 0; margin: 0; }
+
+.it-service-card li {
+  position: relative;
+  padding-left: 24px;
+  margin-bottom: 14px;
+  color: #555555 !important; 
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+.it-service-card li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #c9a84c; 
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* ================= 4. PROCESS SECTION (DARK) ================= */
+.it-process {
+  background-color: #08080a;
+}
+
+.it-process-subtext, .it-why-subtext {
+  font-size: 16px;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.65) !important;
+}
+
+.it-process-grid {
+  max-width: 1350px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+}
+
+/* Process Cards */
+.process-card {
+  padding: 35px;
+  text-align: left;
+  background: #111111;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.process-card:hover {
+  transform: translateY(-8px);
+  background: #151515;
+  border-color: rgba(201, 168, 76, 0.4);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), 0 0 30px rgba(201, 168, 76, 0.1);
+}
+
+.process-number {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #c9a84c;
+  color: #0a0a0a;
+  font-size: 22px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 25px;
+  transition: transform 0.3s ease;
+}
+
+.process-card:hover .process-number {
+  transform: scale(1.1) rotate(5deg);
+}
+
+.process-card h3 {
+  color: #ffffff;
+  font-size: 22px;
+  margin-bottom: 16px;
+  font-family: 'Playfair Display', serif;
+}
+
+.process-card p {
+  color: rgba(255, 255, 255, 0.65) !important;
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+/* ================= 5. WHY CHOOSE US (WHITE) ================= */
+.it-why {
+  background-color: #ffffff !important;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+  padding: 100px 20px;
+}
+
+.it-why .section-heading h2 { color: #1a1a1a !important; }
+.it-why .section-tag { background: rgba(201, 168, 76, 0.1) !important; }
+.it-why-subtext { color: #555555 !important; }
+
+.it-why-grid {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+/* White Cards for Why Choose Us */
+.why-card {
+  background: #f8f9fa !important;
+  border: 1px solid rgba(0, 0, 0, 0.06) !important;
+  border-radius: 16px;
+  padding: 35px;
+  text-align: left;
+  transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.why-card:hover {
+  background: #ffffff !important;
+  transform: translateY(-8px);
+  border-color: rgba(201, 168, 76, 0.4) !important;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08), 0 0 20px rgba(201, 168, 76, 0.15);
+}
+
+.why-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: rgba(201, 168, 76, 0.1) !important;
+  border: 1px solid #c9a84c !important;
+  color: #c9a84c !important;
+  font-size: 20px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 25px;
+  transition: all 0.3s ease;
+}
+
+.why-card:hover .why-icon {
+  background: #c9a84c !important;
+  color: #ffffff !important;
+  transform: scale(1.1) rotate(5deg);
+  box-shadow: 0 6px 15px rgba(201, 168, 76, 0.4);
+}
+
+.why-card h3 {
+  font-size: 22px;
+  color: #1a1a1a !important;
+  margin-bottom: 16px;
+  font-weight: 700;
+  font-family: 'Playfair Display', serif;
+  transition: color 0.3s ease;
+}
+
+.why-card:hover h3 {
+  color: #c9a84c !important;
+}
+
+.why-card p {
+  color: #666666 !important;
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+/* ================= 6. CTA SECTION (DARK) ================= */
+.it-cta {
+  background-color: #08080a;
+  border-top: 1px solid rgba(201, 168, 76, 0.15);
+  padding: 120px 20px;
+}
+
+.it-cta-container {
+  position: relative;
+  max-width: 950px;
+  margin: auto;
+  text-align: center;
+  z-index: 2;
+}
+
+.it-cta h2 {
+  margin-top: 20px;
+  font-size: clamp(32px, 5vw, 48px);
+  color: #ffffff;
+  line-height: 1.25;
+}
+
+.it-cta p {
+  margin: 30px auto;
+  max-width: 820px;
+  font-size: 17px;
+  line-height: 1.9;
+  color: rgba(255, 255, 255, 0.75) !important;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 992px) {
+  .it-about-container {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+  
+  .it-about-text {
+    text-align: center;
+  }
+
+  .it-about-text h2 {
+    text-align: center;
+  }
+
+  .it-about-highlight {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .it-page section {
+    padding: 80px 20px;
+  }
+  
+  .it-about-highlight {
+    grid-template-columns: 1fr;
+  }
+  
+  .it-cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .primary-btn, .secondary-btnit, .cta-primary, .cta-secondary {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .it-hero-content {
+    padding: 30px 20px;
+  }
+}

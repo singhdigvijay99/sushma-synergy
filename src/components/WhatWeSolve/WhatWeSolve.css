@@ -1,0 +1,213 @@
+/* =========================================================
+   WHAT WE SOLVE - LUXURY GOLD ANIMATION
+========================================================= */
+
+.solve-section {
+  position: relative;
+  padding: 120px 20px;
+  background: #08080a; 
+  overflow: hidden;
+}
+
+/* Background Subtle Gradient */
+.solve-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 0%, rgba(201, 168, 76, 0.05), transparent 60%);
+  pointer-events: none;
+}
+
+.solve-container {
+  max-width: 1350px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+/* =========================================================
+   HEADING
+========================================================= */
+.solve-heading {
+  max-width: 850px;
+  margin: 0 auto 70px;
+  text-align: center;
+}
+
+.solve-heading .section-tag {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #c9a84c !important;
+  background: rgba(201, 168, 76, 0.08) !important;
+  border: 1px solid rgba(201, 168, 76, 0.3) !important;
+  padding: 8px 20px;
+  border-radius: 40px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.solve-heading h2 {
+  margin: 0 0 24px;
+  color: #ffffff !important;
+  font-size: clamp(32px, 4vw, 46px);
+  line-height: 1.2;
+  font-family: 'Playfair Display', serif;
+}
+
+.solve-heading h2 span {
+  display: block;
+  color: #c9a84c !important;
+}
+
+.solve-heading p {
+  margin: 0 auto;
+  max-width: 750px;
+  color: rgba(255, 255, 255, 0.6) !important;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* =========================================================
+   PREMIUM CARDS GRID
+========================================================= */
+.solve-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 26px;
+}
+
+/* The actual card container */
+.solve-card {
+  position: relative;
+  min-height: 300px;
+  border-radius: 16px;
+  background: #111113;
+  padding: 1px; /* This creates the border space */
+  overflow: hidden;
+  transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.4s ease;
+  cursor: pointer;
+}
+
+/* Animated Golden Border */
+.solve-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    120deg,
+    transparent 20%,
+    rgba(201, 168, 76, 0.8) 50%,
+    transparent 80%
+  );
+  background-size: 200% 200%;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  animation: rotateBorder 3s linear infinite;
+  z-index: 0;
+}
+
+.solve-card:hover::before {
+  opacity: 1;
+}
+
+/* Inner Content Wrapper */
+.card-inner {
+  position: relative;
+  background: #111113;
+  border-radius: 15px; /* Slightly less than parent */
+  padding: 40px 32px;
+  height: 100%;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  transition: background 0.4s ease;
+}
+
+/* Hover State */
+.solve-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.8), 0 0 30px rgba(201, 168, 76, 0.15);
+}
+
+.solve-card:hover .card-inner {
+  background: linear-gradient(180deg, #161618 0%, #111113 100%);
+}
+
+/* =========================================================
+   CONTENT STYLING
+========================================================= */
+.solve-number {
+  display: block;
+  margin-bottom: 30px;
+  color: rgba(201, 168, 76, 0.3) !important;
+  font-size: 40px;
+  font-weight: 900;
+  font-family: 'Playfair Display', serif;
+  line-height: 1;
+  transition: all 0.4s ease;
+}
+
+.solve-card:hover .solve-number {
+  color: #c9a84c !important;
+  transform: translateY(-4px);
+  text-shadow: 0 4px 15px rgba(201, 168, 76, 0.3);
+}
+
+.solve-card h3 {
+  margin: 0 0 16px;
+  color: #ffffff !important;
+  font-size: 22px;
+  line-height: 1.35;
+  font-family: 'Playfair Display', serif;
+  transition: color 0.3s ease;
+}
+
+.solve-card:hover h3 {
+  color: #e8c97a !important;
+}
+
+.solve-card p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.55) !important;
+  font-size: 15px;
+  line-height: 1.7;
+  transition: color 0.3s ease;
+}
+
+.solve-card:hover p {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+/* =========================================================
+   KEYFRAMES & RESPONSIVE
+========================================================= */
+@keyframes rotateBorder {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+@media (max-width: 1100px) {
+  .solve-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .solve-section {
+    padding: 80px 20px;
+  }
+
+  .solve-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .solve-card {
+    min-height: auto;
+  }
+  
+  .card-inner {
+    padding: 32px 24px;
+  }
+}

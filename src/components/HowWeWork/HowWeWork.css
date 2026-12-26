@@ -1,0 +1,248 @@
+/* =========================================================
+   HOW WE WORK - DARK THEME PREMIUM
+========================================================= */
+
+.how-section {
+  padding: 110px 20px;
+  background: #08080b; /* Deep Black Background */
+  border-top: 1px solid rgba(201, 168, 76, 0.15);
+  overflow: hidden;
+  position: relative;
+}
+
+/* Thodi si background me golden roshni (Glow) */
+.how-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 800px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(201, 168, 76, 0.08), transparent 60%);
+  filter: blur(60px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.how-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+/* =========================================================
+   HEADING
+========================================================= */
+.how-heading {
+  max-width: 850px;
+  margin: 0 auto 80px;
+  text-align: center;
+}
+
+.how-heading .section-tag {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: #c9a84c !important;
+  background: rgba(201, 168, 76, 0.08) !important;
+  border: 1px solid rgba(201, 168, 76, 0.3) !important;
+  padding: 8px 20px;
+  border-radius: 40px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.how-heading h2 {
+  margin: 0 0 20px;
+  color: #ffffff !important;
+  font-size: clamp(32px, 4vw, 42px);
+  line-height: 1.25;
+  font-family: 'Playfair Display', serif;
+}
+
+.how-heading h2 span {
+  display: block;
+  color: #c9a84c !important;
+}
+
+.how-heading p {
+  max-width: 760px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.65) !important;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* =========================================================
+   PROCESS TIMELINE
+========================================================= */
+.how-process {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  max-width: 1300px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.how-step {
+  width: 220px;
+  text-align: center;
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.how-step:hover {
+  transform: translateY(-6px);
+}
+
+/* Wrapper for Pulse Effect */
+.how-number-wrapper {
+  position: relative;
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Golden Pulsing ring animation */
+.how-number-wrapper::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: rgba(201, 168, 76, 0.15);
+  border: 1px solid rgba(201, 168, 76, 0.4);
+  opacity: 0;
+  z-index: 0;
+}
+
+.how-step:hover .how-number-wrapper::before {
+  animation: pulseRing 1.5s infinite;
+}
+
+@keyframes pulseRing {
+  0% { transform: scale(0.9); opacity: 0.6; }
+  100% { transform: scale(1.4); opacity: 0; }
+}
+
+/* The Number Circle */
+.how-number {
+  position: relative;
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(201, 168, 76, 0.5);
+  border-radius: 50%;
+  background: #111111;
+  color: #c9a84c !important;
+  font-size: 18px;
+  font-weight: 700;
+  font-family: 'Playfair Display', serif;
+  z-index: 1;
+  transition: all 0.4s ease;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Hover par Circle Gold ho jayega */
+.how-step:hover .how-number {
+  background: #c9a84c !important;
+  color: #0a0a0a !important;
+  border-color: #c9a84c;
+  box-shadow: 0 0 30px rgba(201, 168, 76, 0.4);
+}
+
+.how-step h3 {
+  margin: 0 0 12px;
+  color: #ffffff !important;
+  font-size: 20px;
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+
+.how-step:hover h3 {
+  color: #e8c97a !important;
+}
+
+.how-step p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.55) !important;
+  font-size: 14.5px;
+  line-height: 1.7;
+  padding: 0 10px;
+  transition: color 0.3s ease;
+}
+
+.how-step:hover p {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+/* =========================================================
+   CONNECTOR LINE WITH SHIMMER (CHAMAK)
+========================================================= */
+.how-connector {
+  flex: 1;
+  max-width: 120px;
+  height: 2px;
+  margin-top: 37px;
+  background: rgba(201, 168, 76, 0.15);
+  position: relative;
+  overflow: hidden;
+  border-radius: 2px;
+}
+
+/* Moving Shimmer Light */
+.connector-shimmer {
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, #e8c97a, transparent);
+  animation: shimmerMove 2.5s infinite linear;
+}
+
+@keyframes shimmerMove {
+  0% { left: -100%; }
+  100% { left: 200%; }
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+@media (max-width: 1000px) {
+  .how-process {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px 30px;
+  }
+
+  .how-step {
+    width: auto;
+  }
+
+  .how-connector {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .how-section {
+    padding: 80px 20px;
+  }
+
+  .how-heading h2 {
+    font-size: 32px;
+  }
+
+  .how-process {
+    grid-template-columns: 1fr;
+  }
+}

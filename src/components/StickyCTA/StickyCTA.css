@@ -1,0 +1,81 @@
+.sticky-cta-wrap {
+  position: fixed;
+  bottom: 28px;
+  right: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 9000;
+}
+
+.sticky-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  text-decoration: none !important;
+  font-size: 22px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.sticky-cta:hover {
+  transform: scale(1.1);
+  box-shadow: 0 10px 28px rgba(0,0,0,0.6);
+}
+
+/* WhatsApp Button (Green) */
+.sticky-cta--wa {
+  background-color: #25D366 !important;
+  color: #ffffff !important;
+}
+
+.sticky-cta--wa svg {
+  fill: #ffffff !important;
+}
+
+.sticky-cta--wa:hover {
+  background-color: #20bd5a !important;
+  box-shadow: 0 10px 28px rgba(37,211,102,0.4) !important;
+}
+
+/* Phone Button (Golden Background + Black Icon) */
+.sticky-cta--phone {
+  background-color: #c9a84c !important; 
+  border: 1px solid #c9a84c !important;
+}
+
+/* Icon ko pakka Black karne ke liye */
+.sticky-cta--phone svg, 
+.sticky-cta--phone svg * {
+  fill: #0a0a0a !important;
+  stroke: #0a0a0a !important;
+  color: #0a0a0a !important;
+}
+
+.sticky-cta--phone:hover {
+  background-color: #e0bc60 !important; 
+  border-color: #e0bc60 !important;
+  box-shadow: 0 10px 28px rgba(201,168,76,0.4) !important;
+}
+
+.sticky-cta--phone:hover svg,
+.sticky-cta--phone:hover svg * {
+  fill: #000000 !important;
+  stroke: #000000 !important;
+}
+
+@media (max-width: 480px) {
+  .sticky-cta-wrap {
+    bottom: 20px;
+    right: 16px;
+  }
+
+  .sticky-cta {
+    width: 46px;
+    height: 46px;
+    font-size: 20px;
+  }
+}

@@ -1,0 +1,194 @@
+/* =========================================================
+   DIVISION SECTION - WHITE & GOLD PREMIUM THEME
+========================================================= */
+
+.division-section {
+  padding: 100px 0;
+  background: #f8f9fa; /* Light clean background */
+  position: relative;
+  overflow: hidden;
+}
+
+/* Section Tag (OUR DIVISIONS) */
+.division-heading .section-tag {
+  display: block;
+  text-align: center;
+  margin: 0 auto 16px;
+  color: #c9a84c !important;
+  background: rgba(201, 168, 76, 0.1) !important;
+  border: 1px solid rgba(201, 168, 76, 0.3) !important;
+  padding: 8px 20px;
+  border-radius: 40px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  width: fit-content;
+  text-transform: uppercase;
+}
+
+.division-title {
+  text-align: center;
+  font-size: clamp(32px, 4vw, 42px);
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: #1a1a1a !important; /* Black text for white bg */
+  font-family: 'Playfair Display', serif;
+  line-height: 1.2;
+}
+
+.division-title span {
+  color: #c9a84c !important;
+}
+
+.division-subtitle {
+  text-align: center;
+  max-width: 700px;
+  margin: 16px auto 60px;
+  font-size: 16px;
+  color: #555555 !important; /* Dark grey for readability */
+  line-height: 1.6;
+}
+
+/* =========================================================
+   GRID & CARDS
+========================================================= */
+
+.division-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 35px;
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.division-card {
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Hover Animation: Lift + Gold Border + Glow */
+.division-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(201, 168, 76, 0.5);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.1), 0 0 20px rgba(201, 168, 76, 0.1);
+}
+
+/* Image Wrapper & Smooth Zoom */
+.division-image-wrapper {
+  height: 260px;
+  overflow: hidden;
+  position: relative;
+}
+
+.division-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.division-card:hover .division-image {
+  transform: scale(1.08);
+}
+
+/* Image ke upar halka sa white gradient taaki text aage chamke */
+.division-image-wrapper::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(255, 255, 255, 0.4) 0%, transparent 30%);
+  pointer-events: none;
+}
+
+/* =========================================================
+   CARD CONTENT
+========================================================= */
+
+.division-content {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.division-content h3 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #1a1a1a !important;
+  font-family: 'Playfair Display', serif;
+  transition: color 0.3s ease;
+}
+
+.division-card:hover .division-content h3 {
+  color: #c9a84c !important; /* Title changes to Gold on hover */
+}
+
+.division-content p {
+  font-size: 15.5px;
+  color: #666666 !important;
+  line-height: 1.7;
+  margin-bottom: 24px;
+  flex-grow: 1;
+}
+
+/* =========================================================
+   EXPLORE BUTTON (ANIMATED)
+========================================================= */
+
+.learn-more-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 28px;
+  background: #1a1a1a; /* Black button */
+  color: #ffffff !important;
+  border: 1px solid #1a1a1a;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-decoration: none !important;
+  transition: all 0.3s ease;
+  width: fit-content;
+  cursor: pointer;
+}
+
+.learn-more-btn span {
+  transition: transform 0.3s ease;
+}
+
+/* Button Hover */
+.learn-more-btn:hover {
+  background: #c9a84c !important; /* Gold on hover */
+  border-color: #c9a84c !important;
+  color: #0a0a0a !important;
+  box-shadow: 0 8px 20px rgba(201, 168, 76, 0.3);
+}
+
+.learn-more-btn:hover span {
+  transform: translateX(4px); /* Arrow moves right */
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+  .division-grid {
+    grid-template-columns: 1fr;
+    width: 100%;
+    padding: 0 20px;
+  }
+
+  .division-image-wrapper {
+    height: 220px;
+  }
+}

@@ -1,0 +1,146 @@
+/* ================= PAGE BASE ================= */
+.collection-page {
+  background: #07070a;
+  color: #fff;
+  min-height: 100vh;
+  padding: 100px 20px;
+}
+
+/* ================= HEADER ================= */
+.collection-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.collection-header h1 {
+  font-size: 42px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.collection-header p {
+  opacity: 0.7;
+}
+
+/* ================= GRID ================= */
+.collection-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+/* ================= CARD ================= */
+.product-card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(201,168,76,0.2);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.4s ease;
+  position: relative;
+}
+
+/* ================= IMAGE ================= */
+.product-image {
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.product-image img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+/* ================= INFO ================= */
+.product-info {
+  padding: 15px;
+}
+
+.product-info h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.product-price {
+  color: #c9a84c;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+/* ================= BUTTON ================= */
+.add-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #c9a84c;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* CLICK EFFECT */
+.add-btn:active {
+  transform: scale(0.95);
+}
+
+/* SHINE EFFECT */
+.add-btn::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(255,255,255,0.2);
+  top: 0;
+  left: -100%;
+  transition: 0.5s;
+}
+
+.add-btn:hover::after {
+  left: 100%;
+}
+
+/* HOVER GLOW */
+.add-btn:hover {
+  box-shadow: 0 0 15px rgba(201,168,76,0.6);
+}
+
+/* SUCCESS STATE (AFTER CLICK) */
+.add-btn.added {
+  background: #1a1a1a;
+  color: #c9a84c;
+  border: 1px solid #c9a84c;
+}
+
+/* ================= CARD HOVER ================= */
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 30px rgba(201,168,76,0.25);
+}
+
+.product-card:hover img {
+  transform: scale(1.08);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 992px) {
+  .collection-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .collection-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .collection-header h1 {
+    font-size: 28px;
+  }
+}

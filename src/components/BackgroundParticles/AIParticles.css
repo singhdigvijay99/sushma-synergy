@@ -1,0 +1,45 @@
+
+/* ================= AI PARTICLES BACKGROUND ================= */
+
+.ai-particles {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* base particle */
+.particle {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background: rgba(201, 168, 76, 0.6);
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(201, 168, 76, 0.5);
+  animation: floatUp 12s infinite linear;
+  opacity: 0.4;
+}
+
+/* different speeds + positions */
+.p0 { left: 10%; animation-duration: 10s; }
+.p1 { left: 20%; animation-duration: 14s; }
+.p2 { left: 35%; animation-duration: 11s; }
+.p3 { left: 50%; animation-duration: 16s; }
+.p4 { left: 70%; animation-duration: 13s; }
+.p5 { left: 85%; animation-duration: 15s; }
+
+/* animation */
+@keyframes floatUp {
+  0% {
+    transform: translateY(100vh) scale(0.6);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateY(-20vh) scale(1.2);
+    opacity: 0;
+  }
+}
